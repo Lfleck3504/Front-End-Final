@@ -1,25 +1,34 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import Header from './components/Header'
+import Navigation from './components/Navigation'
+import Footer from './components/Footer'
+
+import Home from './pages/Home'
+import About from './pages/About'
+import Events from './pages/Events'
+import Gallery from './pages/Gallery'
+import Contact from './pages/Contact'
+
+import './App.css'
+
 function App() {
-  return (
-    <>
-      <header>
-        <h1>Molloy University Chess Club</h1>
-      </header>
+    return (
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
+            <Header />
+            <Navigation />
 
-      <main>
-        <section>
-          <h2>Welcome to the Chess Club</h2>
-          <p>
-            Learn, practice, and enjoy chess with fellow Molloy
-            University students. Players of all skill levels are welcome.
-          </p>
-        </section>
-      </main>
+            <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/about" element={<About />} />
+                <Route path="/events" element={<Events />} />
+                <Route path="/gallery" element={<Gallery />} />
+                <Route path="/contact" element={<Contact />} />
+            </Routes>
 
-      <footer>
-        <p>Molloy University Chess Club</p>
-      </footer>
-    </>
-  )
+            <Footer />
+        </BrowserRouter>
+    )
 }
 
 export default App
