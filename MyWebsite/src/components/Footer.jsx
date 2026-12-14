@@ -3,6 +3,7 @@ function Footer() {
         <footer>
             <p>Molloy University Chess Club</p>
             <p>Student website project</p>
+            <p>Be Decent</p>
         </footer>
     )
 }
