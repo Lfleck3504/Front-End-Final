@@ -2,41 +2,65 @@
     {
         "id": 1,
         "image": "board1.png",
-        "title": "Chess Club Photo 1"
+        "thumbnail": "board1-320.png",
+        "title": "Chess Club Photo 1",
+        "width": 476,
+        "height": 594
     },
     {
         "id": 2,
         "image": "board2.png",
-        "title": "Chess Club Photo 2"
+        "thumbnail": "board2-320.png",
+        "title": "Chess Club Photo 2",
+        "width": 484,
+        "height": 587
     },
     {
         "id": 3,
         "image": "board3.png",
-        "title": "Chess Club Photo 3"
+        "thumbnail": "board3-320.png",
+        "title": "Chess Club Photo 3",
+        "width": 479,
+        "height": 595
     },
     {
         "id": 4,
         "image": "board4.png",
-        "title": "Chess Club Photo 4"
+        "thumbnail": "board4-320.png",
+        "title": "Chess Club Photo 4",
+        "width": 477,
+        "height": 599
     },
     {
         "id": 5,
         "image": "board5.png",
-        "title": "Chess Club Photo 5"
+        "thumbnail": "board5-320.png",
+        "title": "Chess Club Photo 5",
+        "width": 474,
+        "height": 594
     },
     {
         "id": 6,
         "image": "board6.png",
-        "title": "Chess Club Photo 6"
+        "thumbnail": "board6-320.png",
+        "title": "Chess Club Photo 6",
+        "width": 479,
+        "height": 595
     },
     {
         "id": 7,
         "image": "board7.png",
-        "title": "Chess Club Photo 7"
+        "thumbnail": "board7-320.png",
+        "title": "Chess Club Photo 7",
+        "width": 474,
+        "height": 596
     },
     {
         "id": 8,
         "image": "NxL chess.jpg",
-        "title": "Chess Club Photo 8"
+        "thumbnail": "NxL chess-320.jpg",
+        "title": "Chess Club Photo 8",
+        "width": 1500,
+        "height": 2000
     }
 ]

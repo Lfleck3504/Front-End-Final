@@ -15,10 +15,23 @@ function Gallery() {
                                 href={`#photo-${photo.id}`}
                             >
                                 <img
-                                    src={`${import.meta.env.BASE_URL}images/gallery/${photo.image}`}
-                                    alt={photo.title}
-                                    loading="lazy"
-                                />
+    src={`${import.meta.env.BASE_URL}images/gallery/${encodeURIComponent(photo.image)}`}
+
+    srcSet={`
+        ${import.meta.env.BASE_URL}images/gallery/${encodeURIComponent(photo.thumbnail)} 320w,
+        ${import.meta.env.BASE_URL}images/gallery/${encodeURIComponent(photo.image)} ${photo.width}w
+    `}
+
+    sizes="(min-width: 1334px) 350px,
+           (min-width: 1000px) 27vw,
+           (min-width: 600px) 42vw,
+           85vw"
+
+    width={photo.width}
+    height={photo.height}
+    alt={photo.title}
+    loading="lazy"
+/>
                             </a>
 
                             <figcaption>{photo.title}</figcaption>
