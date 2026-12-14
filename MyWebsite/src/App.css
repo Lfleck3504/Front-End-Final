@@ -78,3 +78,58 @@ nav a:focus-visible {
         flex-direction: row;
     }
 }
+.hero {
+    background-color: #800020;
+    color: #ffffff;
+    text-align: center;
+    padding: 4em 2em;
+}
+
+.hero h2 {
+    color: #ffffff;
+    font-size: 2.2em;
+}
+
+.button {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #800020;
+    padding: 0.8em 1.5em;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: #dddddd;
+}
+
+.activityGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5em;
+}
+
+.activityCard {
+    background-color: #f4f4f4;
+    padding: 1.5em;
+    border-radius: 8px;
+    border-top: 4px solid #800020;
+    transition: transform 0.3s;
+}
+
+.activityCard:hover {
+    transform: translateY(-5px);
+}
+
+.activityCard h3 {
+    color: #800020;
+}
+
+@media (min-width: 768px) {
+    .activityGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
