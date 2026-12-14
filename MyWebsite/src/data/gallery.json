@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "image": "board1.png",
+        "title": "Chess Club Photo 1"
+    },
+    {
+        "id": 2,
+        "image": "board2.png",
+        "title": "Chess Club Photo 2"
+    },
+    {
+        "id": 3,
+        "image": "board3.png",
+        "title": "Chess Club Photo 3"
+    },
+    {
+        "id": 4,
+        "image": "board4.png",
+        "title": "Chess Club Photo 4"
+    },
+    {
+        "id": 5,
+        "image": "board5.png",
+        "title": "Chess Club Photo 5"
+    },
+    {
+        "id": 6,
+        "image": "board6.png",
+        "title": "Chess Club Photo 6"
+    },
+    {
+        "id": 7,
+        "image": "board7.png",
+        "title": "Chess Club Photo 7"
+    },
+    {
+        "id": 8,
+        "image": "NxL chess.jpg",
+        "title": "Chess Club Photo 8"
+    }
+]
