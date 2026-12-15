@@ -1,9 +1,11 @@
-import { Link } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 
 function MenuItem({ path, label }) {
     return (
         <li>
-            <Link to={path}>{label}</Link>
+            <NavLink to={path} end={path === '/'}>
+                {label}
+            </NavLink>
         </li>
     )
 }

@@ -22,6 +22,14 @@ function Home() {
                     perfecting your endgame, our club welcomes everyone.
                 </p>
             </section>
+            
+<section className="meetingBanner">
+    <h2>Come Play Chess With Us!</h2>
+    <p><strong>Every Tuesday and Thursday</strong></p>
+    <p>3:30 PM – 4:30 PM | Kellenburg, Room 015</p>
+
+    <Link to="/events">View Meeting Information →</Link>
+</section>
 
 <section>
     <h2>Learn at Your Level</h2>
