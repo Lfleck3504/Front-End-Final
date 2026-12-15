@@ -3,7 +3,7 @@ function Header() {
         <header>
             <img
                 className="clubLogo"
-                src={`${import.meta.env.BASE_URL}images/logos/Chess Logo.jpg`}
+                src={`${import.meta.env.BASE_URL}images/logos/chess-logo.png`}
                 alt="Molloy University Chess Club Logo"
             />
 
