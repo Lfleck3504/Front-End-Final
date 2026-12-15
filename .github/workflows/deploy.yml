@@ -38,6 +38,17 @@ jobs:
       - name: Build website
         working-directory: MyWebsite
         run: npm run build
+        
+      - name: Create React Router entry points
+        working-directory: MyWebsite/dist
+        run: |
+          for page in about events gallery contact; do
+            mkdir -p "$page"
+            cp index.html "$page/index.html"
+          done
+
+      - name: Support React Router
+        run: cp MyWebsite/dist/index.html MyWebsite/dist/404.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
