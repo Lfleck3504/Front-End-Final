@@ -1,25 +1,10 @@
 [
-    {
-        "id": 1,
-        "image": "board1.png",
-        "thumbnail": "board1-320.png",
-        "title": "Chess Club Photo 1",
-        "width": 476,
-        "height": 594
-    },
-    {
-        "id": 2,
-        "image": "board2.png",
-        "thumbnail": "board2-320.png",
-        "title": "Chess Club Photo 2",
-        "width": 484,
-        "height": 587
-    },
+
     {
         "id": 3,
         "image": "board3.png",
         "thumbnail": "board3-320.png",
-        "title": "Chess Club Photo 3",
+        "title": "President of Chess Club",
         "width": 479,
         "height": 595
     },
@@ -27,7 +12,7 @@
         "id": 4,
         "image": "board4.png",
         "thumbnail": "board4-320.png",
-        "title": "Chess Club Photo 4",
+        "title": "Vice President of Chess Club",
         "width": 477,
         "height": 599
     },
@@ -35,7 +20,7 @@
         "id": 5,
         "image": "board5.png",
         "thumbnail": "board5-320.png",
-        "title": "Chess Club Photo 5",
+        "title": "Secretary of Chess Club",
         "width": 474,
         "height": 594
     },
@@ -43,7 +28,7 @@
         "id": 6,
         "image": "board6.png",
         "thumbnail": "board6-320.png",
-        "title": "Chess Club Photo 6",
+        "title": "Treasurer of Chess Club",
         "width": 479,
         "height": 595
     },
@@ -51,7 +36,7 @@
         "id": 7,
         "image": "board7.png",
         "thumbnail": "board7-320.png",
-        "title": "Chess Club Photo 7",
+        "title": "Social Media Director of Chess Club",
         "width": 474,
         "height": 596
     },
@@ -59,7 +44,7 @@
         "id": 8,
         "image": "NxL chess.jpg",
         "thumbnail": "NxL chess-320.jpg",
-        "title": "Chess Club Photo 8",
+        "title": "Chess Club President vs. Molloy University President",
         "width": 1500,
         "height": 2000
     }

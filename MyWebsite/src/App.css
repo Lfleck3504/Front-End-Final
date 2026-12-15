@@ -268,3 +268,10 @@ nav a:focus-visible {
 .lightboxClose:hover {
     color: #ffaaaa;
 }
+footer a {
+    color: #ffffff;
+}
+
+footer a:hover {
+    color: #ffaaaa;
+}
