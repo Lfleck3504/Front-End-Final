@@ -55,7 +55,7 @@ function Gallery() {
                             </a>
 
                             <img
-                                src={`${import.meta.env.BASE_URL}images/gallery/${photo.image}`}
+                                src={`${import.meta.env.BASE_URL}images/gallery/${encodeURIComponent(photo.image)}`}
                                 alt={photo.title}
                                 loading="lazy"
                             />
